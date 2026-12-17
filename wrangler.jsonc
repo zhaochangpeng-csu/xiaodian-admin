@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "xingyu-shop",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "xingyu-shop",
+      // 在 Cloudflare 网页端创建 D1 数据库后，将下方替换为你的真实 database_id
+      "database_id": "68bbc36a-8fb2-4156-bcae-a825ac8b9d9d"
+    }
+  ]
+}

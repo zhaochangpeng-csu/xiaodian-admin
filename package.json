@@ -1,0 +1,34 @@
+{
+  "name": "xingyu-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "init:local": "wrangler d1 migrations apply DB --local",
+    "dev": "npm run build && npm run init:local && wrangler dev --local --ip 127.0.0.1 --port 8787 --var LOCAL_DEMO:yes",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "test:ui": "playwright test",
+    "preview:deploy": "npm run build && wrangler deploy --dry-run --domain mai-gpt-plus-hao-ke-yong-codex-astra.ccwu.cc",
+    "deploy": "npm run build && wrangler d1 migrations apply DB --remote && wrangler deploy --strict --domain mai-gpt-plus-hao-ke-yong-codex-astra.ccwu.cc"
+  },
+  "dependencies": {
+    "jose": "^6.1.0",
+    "lucide-vue-next": "^0.577.0",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260201.0",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/vite": "^4.2.0",
+    "@types/qrcode": "^1.5.5",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vue-tsc": "^3.2.0",
+    "wrangler": "^4.65.0"
+  }
+}
