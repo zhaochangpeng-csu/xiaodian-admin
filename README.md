@@ -6,7 +6,6 @@
 
 目标域名：`mai-gpt-plus-hao-ke-yong-codex-astra.ccwu.cc`
 
-
 ### 1. 创建并初始化 D1 数据库（免费免绑卡）
 1. 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)，左侧进入 **Storage & Databases -> D1 SQL Database -> Create**。
 2. 数据库名称填 `xingyu-shop`，点击创建，复制详情页里的 **Database ID**。
